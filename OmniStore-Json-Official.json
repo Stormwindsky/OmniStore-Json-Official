@@ -3,7 +3,7 @@
   "spdx_license": "MIT",
   "store": {
     "name": "OmniStore Official Store",
-    "description": "Decentralized JSON repository for OmniStore (MIT).",
+    "description": "Decentralized JSON repository for the official OmniStore (MIT).",
     "author": {
       "name": "Stormwindsky",
       "url": "https://github.com/Stormwindsky"
@@ -13,29 +13,29 @@
   "apps": [
     {
       "id": "org.example.app",
-      "name": "Example App",
+      "name": "Luanti",
       "version": "1.0.0",
-      "category": "Utilities",
-      "description": "Replace this entry with your application description.",
-      "icon": "📦",
-      "official": true,
-      "license": "LGPL-2.1-or-later",
-      "source_url": "https://github.com/Stormwindsky/Template-Json-OmniStore",
+      "category": "Games",
+      "description": "Minecraft like / clone, but free & Open Source",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Minetest_logo.png",
+      "official": false,
+      "license": "LGPL 2.1",
+      "source_url": "https://github.com/luanti-org/luanti",
       "author": {
-        "name": "Stormwindsky",
-        "url": "https://github.com/Stormwindsky"
+        "name": "Perttu Ahola",
+        "url": "https://github.com/celeron55"
       },
       "downloads": {
         "linux": {
-          "url": "https://Stormwindsky.com/app-x86_64.AppImage",
+          "url": "https://www.luanti.org/en/downloads/",
           "format": "AppImage"
         },
         "windows": {
-          "url": "https://Stormwindsky.com/app-setup.exe",
+          "url": "https://www.luanti.org/en/downloads/",
           "format": "EXE"
         },
         "android": {
-          "url": "https://Stormwindsky.com/app.apk",
+          "url": "https://f-droid.org/packages/net.minetest.minetest/",
           "format": "APK"
         }
       }
