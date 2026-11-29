@@ -29,6 +29,16 @@
         "https://www.youtube.com/watch?v=KHjZs5Zx1AY",
         "https://www.youtube.com/watch?v=sQJUKQC9_1M"
       ],
+      "images": [
+        "https://www.luanti.org/media/gallery/1.jpg",
+        "https://www.luanti.org/media/gallery/2.jpg",
+        "https://www.luanti.org/media/gallery/3.jpg",
+        "https://www.luanti.org/media/gallery/4.jpg",
+        "https://www.luanti.org/media/gallery/5.jpg",
+        "https://www.luanti.org/media/gallery/6.jpg",
+        "https://www.luanti.org/media/gallery/7.jpg",
+        "https://www.luanti.org/media/gallery/8.jpg"
+      ],
       "downloads": {
         "linux": {
           "url": "https://www.luanti.org/en/downloads/",
