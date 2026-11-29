@@ -28,7 +28,7 @@
       "downloads": {
         "linux": {
           "url": "https://www.luanti.org/en/downloads/",
-          "format": "flatpak"
+          "format": "Flatpak"
         },
         "windows": {
           "url": "https://www.luanti.org/en/downloads/",
