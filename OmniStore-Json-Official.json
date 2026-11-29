@@ -25,6 +25,10 @@
         "name": "Perttu Ahola",
         "url": "https://github.com/celeron55"
       },
+      "videos": [
+        "https://www.youtube.com/watch?v=KHjZs5Zx1AY",
+        "https://www.youtube.com/watch?v=sQJUKQC9_1M"
+      ],
       "downloads": {
         "linux": {
           "url": "https://www.luanti.org/en/downloads/",
