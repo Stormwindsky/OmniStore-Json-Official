@@ -82,6 +82,35 @@
           "format": "EXE"
         }
       }
+    },
+    {
+      "id": "com.stormwindsky.runrunmyznak",
+      "name": "Run ! Run ! my Znak !!!",
+      "version": "1.0.0",
+      "category": "Games",
+      "description": "Open Source Game made by Stormwindsky under Rust Language inspired from The Dino Run from the Chrome Navigator when you don't have internet !",
+      "icon": "https://raw.githubusercontent.com/Stormwindsky/Run-Run-my-Znak/main/icon.png",
+      "official": true,
+      "license": "MIT-0",
+      "source_url": "https://github.com/Stormwindsky/Run-Run-my-Znak",
+      "author": {
+        "name": "Stormwindsky",
+        "url": "https://github.com/Stormwindsky"
+      },
+      "images": [
+        "https://m.gjcdn.net/game-screenshot/700/54100856-gskad9k2-v4.webp",
+        "https://m.gjcdn.net/game-screenshot/700/54100857-ll-b2rcw3z9-v4.webp"
+      ],
+      "downloads": {
+        "linux": {
+          "url": "https://github.com/Stormwindsky/Run-Run-my-Znak/releases/download/v1/run-run-my-znak.deb",
+          "format": "DEB"
+        },
+        "windows": {
+          "url": "https://github.com/Stormwindsky/Run-Run-my-Znak/releases/download/v1/run-run-my-znak.exe",
+          "format": "EXE"
+        }
+      }
     }
   ]
 }
