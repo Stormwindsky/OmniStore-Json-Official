@@ -53,6 +53,35 @@
           "format": "APK"
         }
       }
+    },
+    {
+      "id": "com.stormwindsky.znaksflight",
+      "name": "Znak's Flight",
+      "version": "1.0.0",
+      "category": "Games",
+      "description": "Znak's Flight is a flappy bird clone open source made with Rust",
+      "icon": "https://raw.githubusercontent.com/Stormwindsky/Znaks-Flight/main/icon.png",
+      "official": true,
+      "license": "MIT-0",
+      "source_url": "https://github.com/Stormwindsky/Znaks-Flight",
+      "author": {
+        "name": "Stormwindsky",
+        "url": "https://github.com/Stormwindsky"
+      },
+      "images": [
+        "https://m.gjcdn.net/game-screenshot/700/54100856-gskad9k2-v4.webp",
+        "https://m.gjcdn.net/game-screenshot/700/54100857-ll-b2rcw3z9-v4.webp"
+      ],
+      "downloads": {
+        "linux": {
+          "url": "https://github.com/Stormwindsky/Znaks-Flight/releases/download/v1/znaks-flight.deb",
+          "format": "DEB"
+        },
+        "windows": {
+          "url": "https://github.com/Stormwindsky/Znaks-Flight/releases/download/v1/znaks-flight.exe",
+          "format": "EXE"
+        }
+      }
     }
   ]
 }
