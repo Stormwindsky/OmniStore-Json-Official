@@ -1,2 +1,2 @@
-# OmniStore-Json-Official
+# Store-windsky-Json-Official
 the official one :)
