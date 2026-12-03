@@ -1,14 +1,14 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Stormwindsky/OmniStore-Json-Official/refs/heads/main/OmniStore-Json-Official.json",
+  "$schema": "https://raw.githubusercontent.com/Stormwindsky/Store-windsky-Json-Official/refs/heads/main/Store-windsky-Json-Official.json",
   "spdx_license": "MIT",
   "store": {
-    "name": "OmniStore Official Store",
+    "name": "Store-windsky Official Store",
     "description": "Decentralized JSON repository for the official OmniStore (MIT).",
     "author": {
       "name": "Stormwindsky",
       "url": "https://github.com/Stormwindsky"
     },
-    "template_url": "https://github.com/Stormwindsky/Template-Json-OmniStore"
+    "template_url": "https://github.com/Stormwindsky/Template-Json-Store-windsky"
   },
   "apps": [
     {
